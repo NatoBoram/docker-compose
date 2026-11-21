@@ -1,6 +1,8 @@
 secrets:
   config:
     file: ./secrets/pnpr.yaml
+  import:
+    file: ./secrets/import.yaml
 
 services:
   pnpr:
@@ -10,10 +12,12 @@ services:
     env_file:
       - .env.pnpr
       - .env.pnpr.local
-    image: ghcr.io/pnpm/pnpr:0.1.0-alpha.17
+    image: ghcr.io/pnpm/pnpr:0.1.0-alpha.21
     secrets:
       - source: config
         target: /home/pnpr/.config/pnpr/config.yaml
+      - source: import
+        target: /home/pnpr/.config/pnpr/import.yaml
     networks:
       - caddy-pnpr
     restart: always
