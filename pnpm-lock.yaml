@@ -13,16 +13,16 @@ importers:
     devDependencies:
       '@prettier/plugin-xml':
         specifier: ^3.4.2
-        version: 3.4.2(prettier@3.9.10)
+        version: 3.4.2(prettier@3.10.1)
       markdownlint-cli2:
         specifier: ^0.24.0
         version: 0.24.0
       prettier:
-        specifier: ^3.9.10
-        version: 3.9.10
+        specifier: ^3.10.1
+        version: 3.10.1
       prettier-plugin-sql:
         specifier: ^0.20.0
-        version: 0.20.0(prettier@3.9.10)
+        version: 0.20.0(prettier@3.10.1)
 
 packages:
 
@@ -348,8 +348,8 @@ packages:
     peerDependencies:
       prettier: ^3.0.3
 
-  prettier@3.9.10:
-    resolution: {integrity: sha512-skGHTH1Yb9QvaTC4hWnRTzEYtCpApF0UMBPz+t/0ZPzP8ihefo/btKd+QA7pUE0fEwA1SbS/NmhyEcstdXOIdA==}
+  prettier@3.10.1:
+    resolution: {integrity: sha512-70vp3ZUYoPlFbF9uiTdXHUUCGEIp7d4+6p+8DYbkm2jP7x/3i/paXVF6dopSI3zd/CEitrZN1rc4i85xWmmXlg==}
     engines: {node: '>=14'}
     hasBin: true
 
@@ -433,10 +433,10 @@ snapshots:
       '@nodelib/fs.scandir': 2.1.5
       fastq: 1.20.1
 
-  '@prettier/plugin-xml@3.4.2(prettier@3.9.10)':
+  '@prettier/plugin-xml@3.4.2(prettier@3.10.1)':
     dependencies:
       '@xml-tools/parser': 1.0.11
-      prettier: 3.9.10
+      prettier: 3.10.1
 
   '@sindresorhus/merge-streams@4.0.0': {}
 
@@ -856,15 +856,15 @@ snapshots:
 
   picomatch@2.3.2: {}
 
-  prettier-plugin-sql@0.20.0(prettier@3.9.10):
+  prettier-plugin-sql@0.20.0(prettier@3.10.1):
     dependencies:
       jsox: 1.2.125
       node-sql-parser: 5.4.0
-      prettier: 3.9.10
+      prettier: 3.10.1
       sql-formatter: 15.8.1
       tslib: 2.8.1
 
-  prettier@3.9.10: {}
+  prettier@3.10.1: {}
 
   punycode.js@2.3.1: {}
 
