@@ -147,7 +147,10 @@
 	import log authentik
 	@authentik host authentik.{$PORKBUN_DOMAIN}
 	handle @authentik {
-		import h1
+		import h1 {
+			not header User-Agent "openid-client/*" # https://github.com/panva/openid-client/discussions/619
+			not header User-Agent "python-requests/*" # https://github.com/TandoorRecipes/recipes/issues/4759
+		}
 		log_name authentik
 
 		import maxmind_geolocation {
@@ -395,7 +398,6 @@
 	@peertube host peertube.{$PORKBUN_DOMAIN}
 	handle @peertube {
 		import h1 {
-			not header User-Agent "openid-client/v6.8.4" # https://github.com/panva/openid-client/discussions/619
 			not header User-Agent "PeerTube/*" # https://github.com/Chocobozzz/PeerTube/issues/7702
 		}
 		log_name peertube
@@ -470,9 +472,7 @@
 	import log tandoor
 	@tandoor host tandoor.{$PORKBUN_DOMAIN}
 	handle @tandoor {
-		import h1 {
-			not header User-Agent "python-requests/2.33.0" # https://github.com/TandoorRecipes/recipes/issues/4759
-		}
+		import h1
 		log_name tandoor
 
 		import maxmind_geolocation {
