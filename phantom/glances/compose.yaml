@@ -1,3 +1,7 @@
+secrets:
+  GLANCES_CONF:
+    file: ./secrets/glances.conf
+
 services:
   glances:
     container_name: glances
@@ -11,14 +15,15 @@ services:
       - path: .env.glances
       - path: .env.glances.local
     image: nicolargo/glances:latest-full
+    secrets:
+      - source: GLANCES_CONF
+        target: /etc/glances/glances.conf
     networks:
       - authentik-glances
       - caddy-glances
     pid: host
     restart: always
     volumes:
-      - ./volumes/glances:/root/.config/glances:ro
-
       - /etc/os-release:/etc/os-release:ro
       - /var/run/docker.sock:/var/run/docker.sock:ro
 
